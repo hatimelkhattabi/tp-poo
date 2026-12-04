@@ -1,0 +1,94 @@
+exercice 0 : 
+2- PS C:\Users\hatim\OneDrive\Desktop\tp1_poo> g++ --version
+g++.exe (Rev7, Built by MSYS2 project) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+PS C:\Users\hatim\OneDrive\Desktop\tp1_poo> python3 --version
+Python 3.15.2
+PS C:\Users\hatim\OneDrive\Desktop\tp1_poo> javac -version
+javac 21.0.13.1
+PS C:\Users\hatim\OneDrive\Desktop\tp1_poo> java -version
+openjdk version "21.0.13.1" 2026-11-17 LTS
+OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS, mixed mode, sharing)
+3-
+python exercice1.py
+javac Exercice1.java # compiler
+java Exercice1
+g++ -std=c++17 -Wall -Wextra exercice1.cpp -o exercice2.exe # compiler  
+.\exercice1.exe
+
+Exercice1 : 
+2- 
+Exercice1.class, contenant le bytecode destiné à la JVM.
+exercice1.exe, contenant le code machine exécutable.
+pour python aucun nouveau fichier parce que l'execution est direct dans le script 
+3-javac Premier.java
+En Java, le nom du fichier doit être identique au nom de la classe publique
+4-
+error: expected ',' or ';' before 'cout'
+python : IndentationError: unexpected indent
+En C++, la suppression du point-virgule provoque une erreur de compilation. En Python, une mauvaise indentation provoque une erreur de type IndentationError.
+Cela montre que C++ utilise les points-virgules pour terminer les instructions simples, tandis que Python utilise l'indentation pour structurer les blocs de code.
+Q1 : Java : compilation avec javac, qui génère un fichier .class contenant du bytecode.
+C++ : compilation avec g++, qui génère un fichier .exe contenant du code machine.
+Python : ne nécessite pas de compilation explicite avant l'exécution.
+Q2 : python : La première instruction du programme, exécutée de haut en bas.
+java : La méthode public static void main(String[] args).
+c++ : La fonction int main().
+Q3 : python : espaces / retour a la ligne
+java : Accolades { } / ;
+c++ :Accolades { }  / ;
+Q4 : Le nom du fichier Java doit être identique au nom de la classe publique, en respectant les majuscules et les minuscules.
+
+Exercice 2 : 
+Q1 : 
+Python : aucune erreur lors de l'affectation de "trente-deux" à la variable, car Python utilise un typage dynamique.
+Java et C++ : l'erreur est détectée lors de la compilation, car ces langages utilisent un typage statique. Une variable de type int ne peut pas recevoir une chaîne de caractères.
+Q2 : 
+Pour obtenir 3.5 en Java et en C++, il faut utiliser 7.0/2 ou 7/2.0.
+En Python, 7//2 permet d'obtenir 3.
+Pour Python l'operateur / effectue une division reele 3.5
+En cpp et java on voit une division entre deux entiers 
+Q3 : Le résultat obtenu en C++ n'est donc pas fiable, car il peut varier selon le compilateur et ses options.
+Q4 :
+Caractéristique	Python	Java	C++
+Type	bool	boolean	bool
+Valeur vraie	True	true	true
+Valeur fausse	False	false	false
+Déclaration	x = True	boolean x = true;	bool x = true;
+Affichage par défaut	True / False	true / false	1 / 0
+
+Exercice 3 : 
+Q1:
+- Python : les fonctions doivent être définies avant leur appel.
+- Java : les méthodes sont définies à l'intérieur de la classe.
+- C++ : les fonctions doivent être déclarées ou définies avant leur appel.
+Si mention() est définie après main() sans déclaration préalable en C++, une erreur de compilation se produit.
+Q2:Java n'accepte pas ArrayList<double> car les collections Java utilisent des types objets et non des types primitifs. Il faut utiliser ArrayList<Double>.
+Q3:Python : déclenche une exception IndexError.
+Java : déclenche une exception IndexOutOfBoundsException.
+C++ : at() déclenche une exception, tandis que [] produit un comportement indéfini.
+Q4:En Python et en Java, les nombres réels s’affichent sous la forme 9.0, tandis qu’en C++ ils peuvent s’afficher sous la forme 9, et le séparateur décimal peut varier selon les paramètres régionaux.
+
+Exercice 4 :
+Q1:
+Python : self, paramètre explicite.
+Java : this, paramètre implicite.
+C++ : this, pointeur implicite.
+Q2:Python permet l'accès direct à l'attribut _notes, contrairement à Java et C++. L'ajout de la note 25 viole l'invariant de la classe (notes entre 0 et 20), ce qui montre que l'encapsulation en Python repose ici sur une convention.
+Q3:Python : un module .py importé avec import.
+Java : une classe publique dans un fichier .java portant son nom.
+C++ : un fichier d'en-tête .hpp inclus avec #include.
+Q4:Python : la méthode __str__() avec print(e).
+Java : la méthode toString() avec System.out.println(e).
+C++ : la surcharge de l'opérateur << avec cout << e.
+Dans notre programme C++, nous avons utilisé la méthode affichage() avec cout << e.affichage(), sans surcharger l'opérateur <<.
+
+Exercice 5 :
+Q1:En Python et en Java, l'affectation e2 = e1 partage le même objet, tandis qu'en C++, elle crée une copie indépendante de l'objet dans notre exercice.
+Q2:En Java et en Python, la référence à l'objet est transmise à la fonction. La fonction peut donc modifier l'objet original sans créer une copie de celui-ci.
+Q3:Un programmeur C++ utilise une référence constante (const Etudiant&) lorsqu'il souhaite consulter un objet sans le modifier et sans effectuer de copie.
+
+Exercice 6 :
